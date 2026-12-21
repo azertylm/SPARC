@@ -1,0 +1,8 @@
+{
+  "name": "SPARC Lab — Simulateur de Courbes de Rotation",
+  "description": "Simulateur interactif 100 % côté client comparant Matière Noire (NFW, DC14, SIDM) et MOND (McGaugh RAR, μ2D VCG) avec vraisemblance en bruit radial corrélé sur galaxies SPARC.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
